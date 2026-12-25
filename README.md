@@ -14,9 +14,7 @@ Welcome to my GitHub Profile! I'm passionate about learning new technologies and
 - Python
 - HTML
 - CSS
-- JavaScript
 - Django
-- SQL
 - Git & GitHub
 
 ## ## 🚀 My Projects
